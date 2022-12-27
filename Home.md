@@ -1,4 +1,4 @@
-## FlexIt
+# FlexIt
 Puzzle Game to Help Web Developers Learn CSS FlexBox
 
 ## The Goal
