@@ -45,16 +45,16 @@ _After adding a child to each of our red flexblocks, our puzzle should look like
 ## Flex Styling: Justify Content
 In this step, we will begin arranging the locations of our flexblocks. We can see from the "Goal" section that the two red flexblocks seem to be evenly spaced within the white canvas. Lets try to do that. Select the white canvas so that it's outlined. Now, within "FlexBlock Details", find the "Justify Content" dropdown. Click it and select the option that says "evenly". Our two red flexblocks along with their green child flexblocks should now be justified so that there is equal space among the gaps between and around them.
 
-This is just how it works when coding. We can consider our white canvas to be an HTML container element like a `div`. Part of its CSS styling includes: `display: flex` to allow it to use flex properties. When we chose the option of "evenly", it was the equivalent of adding code in our CSS styling to be: `justify-content: space-evenly`. This literally justifies the spacing of its direct children. You can refer to this [mdn reference](https://developer.mozilla.org/en-US/docs/Web/CSS/justify-content) for all the coding options of justify-content.
+This is just how it works when coding. We can consider our white canvas to be an HTML container element like a `div`. Part of its CSS styling includes: `display: flex` to allow it to use flex properties. When we chose the option of "evenly", it was the equivalent of adding code in our CSS styling to be: `justify-content: space-evenly`. This literally justifies the spacing of its direct children. You can refer to this [justify-content mdn reference](https://developer.mozilla.org/en-US/docs/Web/CSS/justify-content) for all the coding options of `justify-content`.
 
-_You are welcome to play around with all the options for "Justify Content". If you followed the above instructions, our puzzle should look like this:_
+_You are welcome to play around "Justify Content", but if you followed the above instructions our puzzle should look like this:_
 
 <img src="https://user-images.githubusercontent.com/3758913/210090775-67a1b1eb-2924-4969-8d90-f67fb817bc6f.png" width="250px" />
 
 ## Flex Styling: Align Items
 Our puzzle is getting closer to completion. We saw how "Justify Content" controlled the spacing of the children within our canvas. Now lets see how "Align Items" works. Click on the first red flexblock to select it, and make sure not to click on the green flexblock within it. Similar to the CSS flex property `justify-content`, the flex property `align-items` also affects the direct children, but along the opposite axis. Whereas `justify-content` currently worked on the horizontal axis, `align-items` will work on the vertical (however this can reverse depending on whether "row" or "column" is selected for "Flex Direction". But that is a more advanced topic that will be covered later). 
 
-Now, within the "FlexBlock Details" section, click on the dropdown for "Align Items" and select "end". See how the alignment of the child green flexblock changed from being at the top or "start" of its parent red flexblock to being at the bottom or "end". Within code, this is the equivalent of adding this styling: `align-items: flex-end` to our red container `div`.
+Now, within the "FlexBlock Details" section, click on the dropdown for "Align Items" and select "end". See how the alignment of the child green flexblock changed from being at the top or "start" of its parent red flexblock to being at the bottom or "end". Within code, this is the equivalent of adding the styling: `align-items: flex-end` to our red container `div`. You can refer to this [align-items mdn reference](https://developer.mozilla.org/en-US/docs/Web/CSS/align-items) for all the coding options of `align-items`.
 
 _Our puzzle should now look like this. Only one more step to go!_
 
