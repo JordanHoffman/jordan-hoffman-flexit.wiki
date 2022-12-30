@@ -32,11 +32,11 @@ Remember how "Justify Content" affected the horizontal spacing and location betw
         </tr>
         <tr>
             <td align="center" valign="middle"><strong>Direction: Column</strong></td>
-            <td align="left" valign="top">x</td>
-            <td align="left" valign="middle">x</td>
-            <td align="left" valign="bottom">x</td>
-            <td align="right" valign="top">x</td>
-            <td align="right" valign="middle">x</td>
+            <td align="center" valign="middle"><img src="https://user-images.githubusercontent.com/3758913/210105509-339ff807-1404-4f1c-828f-0696124ab9c6.png" width="150px" /></td>
+            <td align="center" valign="middle"><img src="https://user-images.githubusercontent.com/3758913/210105562-a1abc4c1-5bdf-499b-b764-d2acc8122964.png" width="150px" /></td>
+            <td align="center" valign="middle"><img src="https://user-images.githubusercontent.com/3758913/210105586-32b725f1-e280-4f09-9b45-fb5199e6c726.png" width="150px" /></td>
+            <td align="center" valign="middle"><img src="https://user-images.githubusercontent.com/3758913/210105643-ec9b93cb-aec8-47fa-bddb-416da46e7449.png" width="150px" /></td>
+            <td align="center" valign="middle"><img src="https://user-images.githubusercontent.com/3758913/210105681-0facae91-ed26-47ea-b117-db64fbde93bb.png" width="150px" /></td>
         </tr>
     </tbody>
 </table>
