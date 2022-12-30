@@ -36,7 +36,7 @@ _You can play around with "Width" as well to see what it does. You will get popu
 ## Creating Flexblocks within Flexblocks: Understanding Layers
 Select our first red flexblock again. Now within the creation section, click "inside". Notice that we now have a 1 x 1 green flexblock within our red one. If you look above at the "layer legend", you will see that it provides us with a handy guide to know who many layers deep each of our flexblocks are. The beginning layer is the white canvas. Direct children of the canvas will be red flexblocks. Direct children of red flexblocks will be green flexblocks, and so on according to the legend. Select the second flexblock and do the same thing, clicking "inside" again.
 
-Each of our red flexblocks should contain a child green flexblock. As long as you have room, you can keep adding children to flexblocks. But the amount of room you have depends on whether your "Flex Direction" is "row" or "column". This is a more advanced topic that will be covered later. 
+Each of our red flexblocks should contain a child green flexblock. As long as you have room, you can keep adding children to flexblocks. But the amount of room you have depends on whether your "Flex Direction" is "row" or "column". This is a more advanced topic that is covered in the lesson on [Flex Direction](https://github.com/JordanHoffman/jordan-hoffman-flexit/wiki/Flex-Direction-&-Its-Side-Effects). 
 
 _After adding a child to each of our red flexblocks, our puzzle should look like this:_
 
@@ -52,7 +52,7 @@ _You are welcome to play around "Justify Content", but if you followed the above
 <img src="https://user-images.githubusercontent.com/3758913/210090775-67a1b1eb-2924-4969-8d90-f67fb817bc6f.png" width="250px" />
 
 ## Flex Styling: Align Items
-Our puzzle is getting closer to completion. We saw how "Justify Content" controlled the spacing of the children within our canvas. Now lets see how "Align Items" works. Click on the first red flexblock to select it, and make sure not to click on the green flexblock within it. Similar to the CSS flex property `justify-content`, the flex property `align-items` also affects the direct children, but along the opposite axis. Whereas `justify-content` currently worked on the horizontal axis, `align-items` will work on the vertical (however this can reverse depending on whether "row" or "column" is selected for "Flex Direction". But that is a more advanced topic that will be covered later). 
+Our puzzle is getting closer to completion. We saw how "Justify Content" controlled the spacing of the children within our canvas. Now lets see how "Align Items" works. Click on the first red flexblock to select it, and make sure not to click on the green flexblock within it. Similar to the CSS flex property `justify-content`, the flex property `align-items` also affects the direct children, but along the opposite axis. Whereas `justify-content` currently worked on the horizontal axis, `align-items` will work on the vertical (however this can reverse depending on whether "row" or "column" is selected for "Flex Direction". This advanced topic is covered in the lesson on [Flex Direction](https://github.com/JordanHoffman/jordan-hoffman-flexit/wiki/Flex-Direction-&-Its-Side-Effects)). 
 
 Now, within the "FlexBlock Details" section, click on the dropdown for "Align Items" and select "end". See how the alignment of the child green flexblock changed from being at the top or "start" of its parent red flexblock to being at the bottom or "end". Within code, this is the equivalent of adding the styling: `align-items: flex-end` to our red container `div`. You can refer to this [align-items mdn reference](https://developer.mozilla.org/en-US/docs/Web/CSS/align-items) for all the coding options of `align-items`.
 
@@ -72,6 +72,6 @@ _Enjoy your first win!_
 <img src="https://user-images.githubusercontent.com/3758913/210095517-f4af2175-0b0c-4508-9321-f2a25c253df0.png" width="600px"/>
 
 ## Next Steps
-Feel free to tackle all the puzzles if you're accustomed to the way `display:flex` works. But if you're new to learning this, you should know that we did not cover the "Flex Direction" option within the toolkit during this lesson. It can become confusing if you're not familiar with it, and I highly recommend you go through the lesson: Flex Direction & Its Side Effects.
+Feel free to tackle all the puzzles if you're accustomed to the way `display:flex` works. But if you're new to learning this, you should know that we did not cover the "Flex Direction" option within the toolkit during this lesson. It can become confusing if you're not familiar with it, and I highly recommend you go through the lesson: [Flex Direction & Its Side Effects](https://github.com/JordanHoffman/jordan-hoffman-flexit/wiki/Flex-Direction-&-Its-Side-Effects).
 
 
