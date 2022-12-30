@@ -52,9 +52,15 @@ _You are welcome to play around with all the options for "Justify Content". If y
 <img src="https://user-images.githubusercontent.com/3758913/210090775-67a1b1eb-2924-4969-8d90-f67fb817bc6f.png" width="250px" />
 
 ## Flex Styling: Align Items
-Our puzzle is getting closer to completion. We saw how "Justify Content" controlled the spacing of the children within our canvas. Now lets see how Align Items works. Click on the first red flexblock to select it, and make sure not to click on the green flexblock within it. Similar to CSS flex property `justify-content`, the flex property `align-items` also affects the direct children, but along the opposite axis. Whereas `justify-content` currently worked on the horizontal axis, `align-items` will work on the vertical. Now, within the "FlexBlock Details" section, click on the dropdown for "Align Items" and select "end".  
+Our puzzle is getting closer to completion. We saw how "Justify Content" controlled the spacing of the children within our canvas. Now lets see how "Align Items" works. Click on the first red flexblock to select it, and make sure not to click on the green flexblock within it. Similar to the CSS flex property `justify-content`, the flex property `align-items` also affects the direct children, but along the opposite axis. Whereas `justify-content` currently worked on the horizontal axis, `align-items` will work on the vertical (however this can reverse depending on whether "row" or "column" is selected for "Flex Direction". But that is a more advanced topic that will be covered later). 
 
-See how the alignment of the child green flexblock changed from being at the top or "start" of its parent red flexblock to being at the bottom or "end". Within code, this is the equivalent of adding this styling: `align-items: flex-end` to our red container `div`.
+Now, within the "FlexBlock Details" section, click on the dropdown for "Align Items" and select "end". See how the alignment of the child green flexblock changed from being at the top or "start" of its parent red flexblock to being at the bottom or "end". Within code, this is the equivalent of adding this styling: `align-items: flex-end` to our red container `div`.
+
+_Our puzzle should now look like this. Only one more step to go!_
+
+<img src="https://user-images.githubusercontent.com/3758913/210092455-0585fdbc-be6e-43ca-9e9f-2bce5f433226.png" width="250px" />
+
+
 
 
 
