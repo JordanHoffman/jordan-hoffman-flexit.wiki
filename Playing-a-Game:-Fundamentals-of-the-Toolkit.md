@@ -11,7 +11,7 @@ After clicking the puzzle button titled "2", you should be presented with a new 
 <br /><br />
 
 ## Creating Flexblocks
-To our right we can see the goal puzzle that we are trying to recreate. In the center in our blank workspace represented by an empty white canvas. To our left is the toolKit. Lets add our very first CSS Flex-Styled block or **"flexblock"** to the canvas. Right below the toolKit is the section called "FlexBlock Creation". There's only one option available which says "inside". Click it and see what happens.
+To our right we can see the goal puzzle that we are trying to recreate. In the center in our blank workspace represented by an empty white canvas. To our left is the toolKit. Lets add our very first CSS Flex-styled container, or as it's called in this game **"flexblock"**, to the canvas. Right below the toolKit is the section called "FlexBlock Creation". There's only one option available which says "inside". Click it and see what happens.
 
 Your canvas should now have a red flexblock in it at the top-left corner. Click "inside" two more times to create three flexblocks total.
 
