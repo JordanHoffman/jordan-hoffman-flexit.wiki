@@ -9,8 +9,35 @@ Notice that in our blank canvas, the default selection within the toolkit for "F
 ## Justification and Alignment Side Effects
 Remember how "Justify Content" affected the horizontal spacing and location between all our child flexblocks, and "Align Items" affected the vertical spacing and location? This is because the flex property `justify-content` always goes in the same axis as `flex-direction`, and `align-items` goes in the opposite axis. So when we choose "row" for "Flex Direction", then "Justify Content" will space horizontally like how a row functions, and "Align Items" will space vertically like how a column functions. But when we choose "column" for "Flex-Direction", then "Justify Content" will space vertically and "Align Items" will space horizontally. Just remember that "Justify Content" always follows the same direction as "Flex-Direction". It may seem tricky, but it works the same way in code and it's an important lesson to learn when styling.
 
-&nbsp; | Justify & Align: start (default) | Justify Content: End | Justify Content: Between | Align Items: End | Align Items: Center  
---- | --- | --- | ---| --- | ---
-Flex-Direction: Row | <p align="center"> <img src="https://user-images.githubusercontent.com/3758913/210103657-34a1fd3c-c9a9-4182-b0d5-4ecb37e485b7.png" width="150px" /></p> | 3 | 4 | 5 | 6
-Flex-Direction: Column | 2 | 3 | 4 | 5 | 6
+<table>
+    <caption>How Flex Direction Row & Column Affect Justification & Alignment</caption>
+    <thead>
+        <tr>
+            <th></th>
+            <th>Justify & Align: Start <br />(default)</th>
+            <th>Justify: End</th>
+            <th>Justify: Evenly</th>
+            <th>Align: End</th>
+            <th>Align: Center</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td align="center" valign="middle"><strong>Direction: Row</strong></td>
+            <td align="center" valign="middle"><img src="https://user-images.githubusercontent.com/3758913/210103657-34a1fd3c-c9a9-4182-b0d5-4ecb37e485b7.png" width="150px" /></td>
+            <td align="center" valign="middle"><img src="https://user-images.githubusercontent.com/3758913/210104747-0da470d8-7253-4c05-ae58-6f8efd0c9dfd.png" width="150px"/></td>
+            <td align="center" valign="middle"><img src="https://user-images.githubusercontent.com/3758913/210105252-412c1325-5666-49ea-a44a-153cfc114bdb.png" width="150px" /></td>
+            <td align="center" valign="middle"><img src="https://user-images.githubusercontent.com/3758913/210105335-6dfdf71d-9085-40d3-883c-fd6cfcbf4886.png" width="150px"/></td>
+            <td align="center" valign="middle"><img src="https://user-images.githubusercontent.com/3758913/210105384-d69a0af4-1168-4d6e-9239-7f06cfba204c.png" width="150px" /></td>
+        </tr>
+        <tr>
+            <td align="center" valign="middle"><strong>Direction: Column</strong></td>
+            <td align="left" valign="top">x</td>
+            <td align="left" valign="middle">x</td>
+            <td align="left" valign="bottom">x</td>
+            <td align="right" valign="top">x</td>
+            <td align="right" valign="middle">x</td>
+        </tr>
+    </tbody>
+</table>
   
