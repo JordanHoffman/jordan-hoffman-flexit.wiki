@@ -31,6 +31,12 @@ Let's start trying to solve this puzzle. We need our two remaining flexblocks to
 
 _You can play around with "Width" as well to see what it does. You will get popups letting you know when there isn't enough room to further increment the height or width. If you followed the above instructions, our puzzle should currently look like this:_
 
-<img src="https://user-images.githubusercontent.com/3758913/210088077-33701556-7dff-4a73-a953-2ac7d82cd9d1.png" width="400px" /img>
+<img src="https://user-images.githubusercontent.com/3758913/210088077-33701556-7dff-4a73-a953-2ac7d82cd9d1.png" width="250px" />
 
+## Creating Flexblocks within Flexblocks: Understanding Layers
+Select our first red flexblock again. Now within the creation section, click "inside". Notice that we now have a 1 x 1 green flexblock within our red one. If you look above at the "layer legend", you will see that it provides us with a handy guide to know who many layers deep each of our flexblocks are. The beginning layer is the white canvas. Direct children of the canvas will be red flexblocks. Direct children of red flexblocks will be green flexblocks, and so on according to the legend. Select the second flexblock and do the same thing, clicking "inside" again.
+
+_Each of our red flexblocks should contain a child green flexblock. As long as you have room, you can keep adding children to flexblocks. But the amount of room you have depends on whether your "Flex Direction" is "row" or "column". This is a more advanced topic that will be covered later. For now, our puzzle should look like this:_
+
+<img src="https://user-images.githubusercontent.com/3758913/210089084-0644c0c2-c5f2-4e1e-8fd9-11c0e96e92ff.png" width="250px" />
 
