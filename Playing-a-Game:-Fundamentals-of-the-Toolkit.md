@@ -69,6 +69,6 @@ And that's it! Our puzzle is done. All that is left is to click the submit butto
 
 
 
-<img src="https://user-images.githubusercontent.com/3758913/210095517-f4af2175-0b0c-4508-9321-f2a25c253df0.png" width="350px"/>
+<img src="https://user-images.githubusercontent.com/3758913/210095517-f4af2175-0b0c-4508-9321-f2a25c253df0.png" width="600px"/>
 
 
