@@ -22,4 +22,15 @@ _As we click "inside", we create more flexblocks within our workspace._
 Notice how there is a purple animated outline around the entire canvas. This means that our canvas is currently selected. Try clicking on the last flexblock we created. Now see how the outline switches to cover that specific flexblock. The outline will always let you know what is currently selected.
 
 ## Deleting Flexblocks
-Make sure your last flexblock is selected. More options have appeared in our toolkit since we have an actual flexblock selected rather than the canvas. We
+Make sure the last of the three flexblocks is selected. More options have appeared in our toolkit now since we have an actual flexblock selected rather than the canvas. Specifically there is a large "DELETE" button in the creation section of our toolkit. Click on it to delete this unecessary flexblock.
+
+_Be aware that deleting a flexblock will delete all flexblocks within it, known as its children. You will be given a confirmation prompt if the flexblock you are trying to delete has children._
+
+## Resizing Flexblocks
+Let's start trying to solve this puzzle. We need our two remaining flexblocks to be taller. Select the first one. Now within the toolkit, find the "Height" option within the "FlexBlock Details" section. As its name suggests, this allows us to control the height to be greater/smaller with the arrow buttons. Click to increase it to the size of 4. Now select the second flexblock and do the same.
+
+_You can play around with "Width" as well to see what it does. You will get popups letting you know when there isn't enough room to further increment the height or width. If you followed the above instructions, our puzzle should currently look like this:_
+
+<img src="https://user-images.githubusercontent.com/3758913/210088077-33701556-7dff-4a73-a953-2ac7d82cd9d1.png" width="400px" /img>
+
+
