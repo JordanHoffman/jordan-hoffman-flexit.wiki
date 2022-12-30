@@ -36,7 +36,16 @@ _You can play around with "Width" as well to see what it does. You will get popu
 ## Creating Flexblocks within Flexblocks: Understanding Layers
 Select our first red flexblock again. Now within the creation section, click "inside". Notice that we now have a 1 x 1 green flexblock within our red one. If you look above at the "layer legend", you will see that it provides us with a handy guide to know who many layers deep each of our flexblocks are. The beginning layer is the white canvas. Direct children of the canvas will be red flexblocks. Direct children of red flexblocks will be green flexblocks, and so on according to the legend. Select the second flexblock and do the same thing, clicking "inside" again.
 
-_Each of our red flexblocks should contain a child green flexblock. As long as you have room, you can keep adding children to flexblocks. But the amount of room you have depends on whether your "Flex Direction" is "row" or "column". This is a more advanced topic that will be covered later. For now, our puzzle should look like this:_
+Each of our red flexblocks should contain a child green flexblock. As long as you have room, you can keep adding children to flexblocks. But the amount of room you have depends on whether your "Flex Direction" is "row" or "column". This is a more advanced topic that will be covered later. 
+
+_After adding a child to each of our red flexblocks, our puzzle should look like this:_
 
 <img src="https://user-images.githubusercontent.com/3758913/210089084-0644c0c2-c5f2-4e1e-8fd9-11c0e96e92ff.png" width="250px" />
+
+## Flex Styling: Justify Content
+In this step, we will begin arranging the locations of our flexblocks. We can see from the "Goal" section that the two red flexblocks seem to be evenly spaced within the white canvas. Lets try to do that. Select the white canvas so that it's outlined. Now, within "FlexBlock Details", find the "Justify Content" dropdown. Click it and select the option that says "evenly". Our two red flexblocks along with the green children in them have now been justified so that there is equal space among the gaps between and around them.
+
+This is just how it works when coding. We can consider our white canvas to be an HTML container element like a `div`. Part of its CSS styling includes: `display: flex` to allow it to use flex properties. When we chose the option of "evenly", it was the equivalent of adding code in our CSS styling to be: `justify-content: space-evenly`. You can refer to this [mdn reference](https://developer.mozilla.org/en-US/docs/Web/CSS/justify-content) for all the coding options of justify-content.
+
+_You are welcome to play around with all the options for "justify content". If you followed the above instructions, our puzzle should look like this:_
 
