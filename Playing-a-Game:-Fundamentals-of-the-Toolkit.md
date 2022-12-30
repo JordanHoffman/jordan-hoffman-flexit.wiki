@@ -67,8 +67,11 @@ Notice this time that instead of the child green flexblock being affected, the r
 
 And that's it! Our puzzle is done. All that is left is to click the submit button at the top-right of the "Workspace" area.
 
-
+_After submitting our puzzle, if we perfectly matched the "Goal" puzzle we will be presented with a screen showing that we won, and then be taken back to the Puzzle Select Page. But if we were missing something or had something extra, red flashing borders will briefly appear around specific pieces of the puzzle to give us hints about what's wrong. Enjoy your first win!_
 
 <img src="https://user-images.githubusercontent.com/3758913/210095517-f4af2175-0b0c-4508-9321-f2a25c253df0.png" width="600px"/>
+
+## Next Steps
+Feel free to tackle all the puzzles if you're accustomed to the way `display:flex` works. But if you're new to learning this, you should know that we did not cover the "Flex Direction" option within the toolkit during this lesson. It can become confusing if you're not familiar with it, and I highly recommend you go through the lesson: Flex Direction & Its Side Effects.
 
 
