@@ -65,9 +65,9 @@ For the final step, we will learn how the flex styling property `align-self` wor
 
 Notice this time that instead of the child green flexblock being affected, the red flexblock itself had its vertical alignment shifted to be at the bottom of its parent white canvas. This special property works the same way in coding and allows more fine-grained control when you need it. Keep in mind that "Align Self" always starts off as "default", meaning that it will follow the alignment set by its parent container's "Align Items" value. This is how it would normally function in code if a value was never set. Changing it to another value is what allows it to break away from its parent's "Align-Items" styling.
 
-And that's it! Our puzzle is done. All that is left is to click the submit button at the top-right of the "Workspace" area.
+And that's it! Our puzzle is done. All that is left is to click the submit button at the top-right of the "Workspace" area. After submitting our puzzle, if we perfectly matched the "Goal" puzzle we will be presented with a screen showing that we won, and then be taken back to the Puzzle Select Page. But if we were missing something or had something extra, red flashing borders will briefly appear around specific pieces of the puzzle to give us hints about what's wrong. 
 
-_After submitting our puzzle, if we perfectly matched the "Goal" puzzle we will be presented with a screen showing that we won, and then be taken back to the Puzzle Select Page. But if we were missing something or had something extra, red flashing borders will briefly appear around specific pieces of the puzzle to give us hints about what's wrong. Enjoy your first win!_
+_Enjoy your first win!_
 
 <img src="https://user-images.githubusercontent.com/3758913/210095517-f4af2175-0b0c-4508-9321-f2a25c253df0.png" width="600px"/>
 
