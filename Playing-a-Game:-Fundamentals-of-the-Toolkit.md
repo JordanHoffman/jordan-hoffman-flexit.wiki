@@ -49,3 +49,5 @@ This is just how it works when coding. We can consider our white canvas to be an
 
 _You are welcome to play around with all the options for "justify content". If you followed the above instructions, our puzzle should look like this:_
 
+<img src="https://user-images.githubusercontent.com/3758913/210090775-67a1b1eb-2924-4969-8d90-f67fb817bc6f.png" width="250px" />
+
