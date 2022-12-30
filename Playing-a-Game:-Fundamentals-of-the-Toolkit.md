@@ -60,6 +60,13 @@ _Our puzzle should now look like this. Only one more step to go!_
 
 <img src="https://user-images.githubusercontent.com/3758913/210092455-0585fdbc-be6e-43ca-9e9f-2bce5f433226.png" width="250px" />
 
+## Flex Styling: Align Self & Completing Our First Puzzle!
+For the final step, we will learn how the flex styling property `align-self` works. Whereas `justify-content` and `align-items` affected the direct children of what we selected, `align-self` will affect exactly what we select. Lets see this in action. Click on the second red flexblock, making sure not to click on its green child flexblock. Now, click on the dropdown all the way at the bottom labeled "Align Self", and select "end".
+
+Notice this time that instead of the child green flexblock being affected, the red flexblock itself had its vertical alignment shifted to be at the bottom of its parent white canvas. This special property works the same way in coding and allows more fine-grained control when you need it. Keep in mind that "Align Self" always starts off as "default", meaning that it will follow the alignment set by its parent container's "Align Items" value. This is how it would normally function in code if a value was never set. Changing it to another value is what allows it to break away from its parent's "Align-Items" styling.
+
+And that's it! Our puzzle is done. All that is left is to click the submit button at the top-right of the "Workspace" area.
+
 
 
 
