@@ -8,6 +8,7 @@ We will not worry about logging in right now. From the [FlexIt Home Screen](http
 After clicking the puzzle button titled "2", you should be presented with a new screen that looks like this:
 
 <img src="https://user-images.githubusercontent.com/3758913/210015065-b7f38d48-7441-4542-b0bd-a3442ab50034.png" width="600px" />
+<br /><br />
 
 ## Creating Flexblocks
 To our right we can see the goal puzzle that we are trying to recreate. In the center in our blank workspace represented by an empty white canvas. To our left is the toolKit. Lets add our very first CSS Flex-Styled block or **"flexblock"** to the canvas. Right below the toolKit is the section called "FlexBlock Creation". There's only one option available which says "inside". Click it and see what happens.
@@ -17,6 +18,7 @@ Your canvas should now have a red flexblock in it at the top-left corner. Click 
 _As we click "inside", we create more flexblocks within our workspace._
 
 <img src="https://user-images.githubusercontent.com/3758913/210086733-8c6588db-1b35-4988-b575-3f80bb2bae75.png" width="600px" />
+<br /><br />
 
 ## Selecting Different Flexblocks
 Notice how there is a purple animated outline around the entire canvas. This means that our canvas is currently selected. Try clicking on the last flexblock we created. Now see how the outline switches to cover that specific flexblock. The outline will always let you know what is currently selected.
@@ -32,6 +34,7 @@ Let's start trying to solve this puzzle. We need our two remaining flexblocks to
 _You can play around with "Width" as well to see what it does. You will get popups letting you know when there isn't enough room to further increment the height or width. If you followed the above instructions, our puzzle should currently look like this:_
 
 <img src="https://user-images.githubusercontent.com/3758913/210088077-33701556-7dff-4a73-a953-2ac7d82cd9d1.png" width="250px" />
+<br /><br />
 
 ## Creating Flexblocks within Flexblocks: Understanding Layers
 Select our first red flexblock again. Now within the creation section, click "inside". Notice that we now have a 1 x 1 green flexblock within our red one. If you look above at the "layer legend", you will see that it provides us with a handy guide to know who many layers deep each of our flexblocks are. The beginning layer is the white canvas. Direct children of the canvas will be red flexblocks. Direct children of red flexblocks will be green flexblocks, and so on according to the legend. Select the second flexblock and do the same thing, clicking "inside" again.
@@ -41,6 +44,7 @@ Each of our red flexblocks should contain a child green flexblock. As long as yo
 _After adding a child to each of our red flexblocks, our puzzle should look like this:_
 
 <img src="https://user-images.githubusercontent.com/3758913/210089084-0644c0c2-c5f2-4e1e-8fd9-11c0e96e92ff.png" width="250px" />
+<br /><br />
 
 ## Flex Styling: Justify Content
 In this step, we will begin arranging the locations of our flexblocks. We can see from the "Goal" section that the two red flexblocks seem to be evenly spaced within the white canvas. Lets try to do that. Select the white canvas so that it's outlined. Now, within "FlexBlock Details", find the "Justify Content" dropdown. Click it and select the option that says "evenly". Our two red flexblocks along with their green child flexblocks should now be justified so that there is equal space among the gaps between and around them.
@@ -50,6 +54,7 @@ This is just how it works when coding. We can consider our white canvas to be an
 _You are welcome to play around "Justify Content", but if you followed the above instructions our puzzle should look like this:_
 
 <img src="https://user-images.githubusercontent.com/3758913/210090775-67a1b1eb-2924-4969-8d90-f67fb817bc6f.png" width="250px" />
+<br /><br />
 
 ## Flex Styling: Align Items
 Our puzzle is getting closer to completion. We saw how "Justify Content" controlled the spacing of the children within our canvas. Now lets see how "Align Items" works. Click on the first red flexblock to select it, and make sure not to click on the green flexblock within it. Similar to the CSS flex property `justify-content`, the flex property `align-items` also affects the direct children, but along the opposite axis. Whereas `justify-content` currently worked on the horizontal axis, `align-items` will work on the vertical (however this can reverse depending on whether "row" or "column" is selected for "Flex Direction". This advanced topic is covered in the lesson on [Flex Direction](https://github.com/JordanHoffman/jordan-hoffman-flexit/wiki/Flex-Direction-&-Its-Side-Effects)). 
@@ -59,6 +64,7 @@ Now, within the "FlexBlock Details" section, click on the dropdown for "Align It
 _Our puzzle should now look like this. Only one more step to go!_
 
 <img src="https://user-images.githubusercontent.com/3758913/210092455-0585fdbc-be6e-43ca-9e9f-2bce5f433226.png" width="250px" />
+<br /><br />
 
 ## Flex Styling: Align Self & Completing Our First Puzzle!
 For the final step, we will learn how the flex styling property `align-self` works. Whereas `justify-content` and `align-items` affected the direct children of what we selected, `align-self` will affect exactly what we select. Lets see this in action. Click on the second red flexblock, making sure not to click on its green child flexblock. Now, click on the dropdown all the way at the bottom labeled "Align Self", and select "end".
@@ -70,6 +76,7 @@ And that's it! Our puzzle is done. All that is left is to click the submit butto
 _Enjoy your first win!_
 
 <img src="https://user-images.githubusercontent.com/3758913/210095517-f4af2175-0b0c-4508-9321-f2a25c253df0.png" width="600px"/>
+<br /><br />
 
 ## Next Steps
 Feel free to tackle all the puzzles if you're accustomed to the way `display:flex` works. But if you're new to learning this, you should know that we did not cover the "Flex Direction" option within the toolkit during this lesson. It can become confusing if you're not familiar with it, and I highly recommend you go through the lesson: [Flex Direction & Its Side Effects](https://github.com/JordanHoffman/jordan-hoffman-flexit/wiki/Flex-Direction-&-Its-Side-Effects).
