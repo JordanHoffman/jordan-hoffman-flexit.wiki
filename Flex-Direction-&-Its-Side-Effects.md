@@ -9,6 +9,8 @@ Notice that in our blank canvas, the default selection within the toolkit for "F
 ## Justification and Alignment Side Effects
 Remember how "Justify Content" affected the horizontal spacing and location between all our child flexblocks, and "Align Items" affected the vertical spacing and location? This is because the flex property `justify-content` always goes in the same axis as `flex-direction`, and `align-items` goes in the opposite axis. So when we choose "row" for "Flex Direction", then "Justify Content" will space horizontally like how a row functions, and "Align Items" will space vertically like how a column functions. But when we choose "column" for "Flex-Direction", then "Justify Content" will space vertically and "Align Items" will space horizontally. Just remember that "Justify Content" always follows the same direction as "Flex-Direction". It may seem tricky, but it works the same way in code and it's an important lesson to learn when styling.
 
+Use this table as a reference if you get confused:
+
 <table>
     <caption>How Flex Direction Row & Column Affect Justification & Alignment</caption>
     <thead>
